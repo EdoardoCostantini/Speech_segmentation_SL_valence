@@ -6,7 +6,7 @@
 root <- dirname(getwd())
 
 # Create a copy of the raw data folder
-if (!exists("raw_data_2")) {
+if (!file.exists("raw_data_2")) {
   dir.create("raw_data_2")
 }
 

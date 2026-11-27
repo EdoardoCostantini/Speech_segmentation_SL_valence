@@ -1,5 +1,5 @@
 mainSLmodels.Rdata
-group_data/long_df_stat.csv
+group_data/*.csv
 /.quarto/
 **/*.quarto_ipynb
 raw_data_2/*.csv
